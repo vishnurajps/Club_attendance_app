@@ -1,0 +1,19 @@
+package com.clubattendance.backend.dto;
+
+public class ResetRequest {
+
+    private String email;
+    private String name;
+    private String newPassword;
+
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
+
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+
+    public String getNewPassword() { return newPassword; }
+    public void setNewPassword(String newPassword) {
+        this.newPassword = newPassword;
+    }
+}
